@@ -1,9 +1,10 @@
 # Project - WhatsApp Web Clone
 
-GitHub Backend REPO: 
-GitHub Frontend REPO: 
+GitHub Backend REPO: https://github.com/akbansal765/rapidQuest-whatsapp-backend
+GitHub Frontend REPO: https://github.com/akbansal765/rapidQuest-whatsapp_frontend
 
-Netlify Link:  (Kindly use the project on your local server if this does not work properly, render server usually sleep after a peroid of inactivity)
+Netlify Link: https://rapidquest-akashbansal.netlify.app/ 
+(Kindly use the project on your local server if this does not work properly, render server usually sleep after a peroid of inactivity)
 
 # Project Setup Instructions
 
